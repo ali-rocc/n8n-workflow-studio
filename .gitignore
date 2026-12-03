@@ -1,0 +1,32 @@
+# Local configuration and credentials
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+*.local
+*.bak
+*.backup
+*service-account*.json
+*serviceAccount*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, build artifacts and local data
+node_modules/
+.next/
+dist/
+*.tsbuildinfo
+coverage/
+logs/
+*.log
+*.sql.gz
+*.dump
+*.db
+*.sqlite*
+private/
+workflow-exports/
+.DS_Store

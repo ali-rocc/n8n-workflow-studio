@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "n8n Workflow",
+  "type": "object",
+  "required": ["name", "nodes", "connections"],
+  "properties": {
+    "id": { "type": ["integer", "string"] },
+    "name": { "type": "string" },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "typeVersion", "position"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "typeVersion": { "type": "integer" },
+          "position": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "parameters": { "type": "object" },
+          "credentials": { "type": "object" }
+        }
+      }
+    },
+    "connections": { "type": "object" },
+    "settings": { "type": "object" },
+    "active": { "type": "boolean" },
+    "tags": { "type": "array", "items": { "type": "string" } }
+  }
+}
